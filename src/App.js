@@ -1,25 +1,16 @@
 import logo from './logo.svg';
 import './App.css';
+import IssueList from './IssueList.js';
+import Event1 from './Event1.js';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        {/* <IssueList/> */}
+        <Event1/>
       </header>
     </div>
   );
 }
-
 export default App;
