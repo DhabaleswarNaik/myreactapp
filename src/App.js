@@ -1,6 +1,5 @@
-import logo from './logo.svg';
 import './App.css';
-import IssueList from './IssueList.js';
+//import IssueList from './IssueList.js';
 import Event1 from './Event1.js';
 
 function App() {
